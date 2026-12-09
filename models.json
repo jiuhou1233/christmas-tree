@@ -1,0 +1,98 @@
+[
+  {
+    "path": "assets/mediapipe/hand_landmark_full.tflite",
+    "sha": "a2b0114dad8135ddc69ee6c35e64d631e0dbafae",
+    "size": 5478688,
+    "sha256": "8c026882c9ec059ce0f8e75266bee5a9a23c341a40e0000df755374d3d1b9b68"
+  },
+  {
+    "path": "assets/mediapipe/hand_landmark_lite.tflite",
+    "sha": "0a0a2ba6c45036044b3f49f57595699ed0aa345c",
+    "size": 2071408,
+    "sha256": "d7fde8ac11f8ce03f8663775bfc323f4fc9f2a38062b4f4efa142874ef5b2a48"
+  },
+  {
+    "path": "assets/mediapipe/hands.binarypb",
+    "sha": "cb6d346fe241aabea2ecb8509c6ac31c7728581d",
+    "size": 550,
+    "sha256": "ab76c4215fca99cc2db1b5885cb8398d210e59ebe685245f72e692b4b58421e4"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_packed_assets.data",
+    "sha": "d3975b2c37e376f70e5fb83d734b12b053a98503",
+    "size": 4326731,
+    "sha256": "bdce7b66bfc5b39ba86a47775c98e0b186fe73f8308c2279f852af4c89ffdf42"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_packed_assets_loader.js",
+    "sha": "6d9e3a3420660c67236c96e5117e8df16c5518a2",
+    "size": 8327,
+    "sha256": "d05c073a62a0c8d2d21c18bc8f158424ece0078ea00a636e9527083b10ca1e17"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_simd_wasm_bin.data",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_simd_wasm_bin.js",
+    "sha": "0bdb30ec9add52d7833734a865c30d63352295b7",
+    "size": 276479,
+    "sha256": "7720172e0775636e64955fb1091958c8294e01aa100c3272b59b2a543c028cb5"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_simd_wasm_bin.wasm",
+    "sha": "2aeaff2447203b511fd355759f226691b190a3be",
+    "size": 6026259,
+    "sha256": "78ef7eb86ebc6424ac06b13f89b9a1fc01ff35e07520e37de98887cf88c06653"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_wasm_bin.js",
+    "sha": "05dad40acfb582d84d9dd7be900497e998afe50d",
+    "size": 276474,
+    "sha256": "2e1faa9965a87f496316e85731c41bde1d9b07dd448f6cd30f5c2262bcd35e29"
+  },
+  {
+    "path": "assets/mediapipe/hands_solution_wasm_bin.wasm",
+    "sha": "ce53d0fdda3ae7aaa4e42b64a21124bee09e1556",
+    "size": 5917209,
+    "sha256": "4e70eaf8063e0e9ac10e682d9d6b55c08d0788f0a8d49925e2e484636526e157"
+  },
+  {
+    "path": "assets/tfjs-hand/detector_lite/group1-shard1of1.bin",
+    "sha": "5451519482d453b9b4757774618c6d22221e68be",
+    "size": 1919420,
+    "sha256": "8ba46d2152f48320cdb8835854f53d469dc6a33933099ff89929755ca1a88d51"
+  },
+  {
+    "path": "assets/tfjs-hand/detector_lite/model.json",
+    "sha": "710dd2233dded2fb7b1096bea2e6401d191b7488",
+    "size": 108902,
+    "sha256": "2de2e139e240169c9794c21676b8ca94da2bbc0146a3e0664133ce66e021b1a5"
+  },
+  {
+    "path": "assets/tfjs-hand/hand-pose-detection.min.js",
+    "sha": "026153b46dd7591c0a4c05cf416c8af1b44d7d42",
+    "size": 24759,
+    "sha256": "f17c3b67bfe4e958e5d5b34c7076015b07c53706a4609acc51dba4b050d7fe59"
+  },
+  {
+    "path": "assets/tfjs-hand/landmark_lite/group1-shard1of1.bin",
+    "sha": "8da7d850342435892611ddd5926510d3633caa01",
+    "size": 2023432,
+    "sha256": "444bee1c7d6d330991bd3ce840a95d0c0afcc3a3fcec47c0c3b7f66a3f3533b0"
+  },
+  {
+    "path": "assets/tfjs-hand/landmark_lite/model.json",
+    "sha": "baaf646d0a507387078b6d38c4ea313bfacec94d",
+    "size": 81452,
+    "sha256": "2d6bd4d3b34a684e96293ff71e31f9fbc1b4922e0a88d82184cb584055ff3783"
+  },
+  {
+    "path": "assets/tfjs-hand/tf.min.js",
+    "sha": "6e834f9d03a9c085d60b58b58df8e85544ce3173",
+    "size": 1469843,
+    "sha256": "300dfae273d20b4046f46a06d735688f03675a807561e9bcb5f664eb2f3d2831"
+  }
+]
