@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data: blob:; worker-src blob:; frame-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src blob: data:">
+<link rel="icon" href="data:,">
+<title>打开我的圣诞树文件</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#170e21;color:#fff0f6;font:16px/1.65 system-ui,-apple-system,sans-serif}main{max-width:620px;margin:8vh auto;padding:24px}h1{font-size:28px;color:#ffb8d9}p{color:#e6d4df}button,.button{display:inline-block;min-height:46px;padding:12px 20px;border:0;border-radius:14px;background:#ffbfdb;color:#34182d;font:inherit;cursor:pointer}input{width:100%;margin:12px 0;color:inherit;font:inherit}a{color:#ffbfdb}#session[hidden]{display:none}#session{position:fixed;inset:0;background:#170e21;z-index:2}#session header{height:calc(58px + env(safe-area-inset-top));padding:calc(6px + env(safe-area-inset-top)) 12px 6px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#281a30}#session header button{min-height:42px;padding:7px 12px;font-size:14px}iframe{display:block;width:100%;height:calc(100% - 58px - env(safe-area-inset-top));border:0}#status{min-height:3em}small{color:#d9bdcf}
+</style>
+<script type="module" src="local-opener-ui.mjs"></script>
+</head>
+<body>
+<main id="instructions">
+<h1>打开我的圣诞树文件</h1>
+<p>将电脑上的 <strong>Christmas.html</strong> 传到 iPhone，保存到“文件”，然后在 Safari 打开本页并选择它。</p>
+<label for="localFile">选择已导出的 HTML 文件</label>
+<input id="localFile" type="file" accept=".html,text/html">
+<button id="openLocal" type="button" disabled>在本机打开</button>
+<p id="status" role="status" aria-live="polite">文件约 55.1 MiB，首次打开可能需要一些时间。</p>
+<p>照片和音乐仅在你的设备读取，不上传服务器，也不保存在本网站。关闭后需重新选择文件。</p>
+<small>请主动点击音乐和摄像头按钮。真实 iPhone/iPad 兼容性尚待验证；若系统关闭页面，请先关闭其他标签页再试。</small>
+<p><a href="./">返回公开演示版</a></p>
+</main>
+<section id="session" hidden aria-label="本机圣诞树">
+<header><span>本机文件 · 未上传</span><button id="closeLocal" type="button">关闭文件</button></header>
+</section>
+</body>
+</html>
