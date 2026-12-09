@@ -1,4 +1,4 @@
-import {preparePhoneDocument} from './phone-prepare.mjs';
+import {preparePhoneDocument} from './phone-prepare.mjs?v=ios-memory-2';
 const status=document.querySelector('#status'),session=document.querySelector('#session');
 let active=null,url=null,privatePrepared=null;
 function close(){
