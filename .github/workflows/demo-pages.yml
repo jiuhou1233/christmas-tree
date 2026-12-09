@@ -18,7 +18,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p site && cp index.html local.html local-opener.mjs local-opener-ui.mjs LICENSE .nojekyll site/
+      - run: mkdir -p site && cp index.html local.html local-opener.mjs local-opener-ui.mjs private.html private-runtime.mjs LICENSE .nojekyll site/ && cp -R private-data site/
       - run: python3 fetch-models.py
         env:
           GITHUB_TOKEN: ${{ github.token }}

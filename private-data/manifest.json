@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "cipher": "AES-256-GCM",
+  "compression": "gzip",
+  "iv": "ZDV1BfO0KKaNPvLX",
+  "bytes": 12597591,
+  "plainBytes": 17727285,
+  "chunks": [
+    {
+      "path": "01.bin",
+      "bytes": 1179648,
+      "sha256": "a7368bd3e29e74498c482c8967b3e77146db516134bbb70ada34bfec87ef18f3"
+    },
+    {
+      "path": "02.bin",
+      "bytes": 1179648,
+      "sha256": "627a3864a82c0eb749516e590e0e5cc4066d3da626be0675e5ac5c5a8a7b7c0e"
+    },
+    {
+      "path": "03.bin",
+      "bytes": 1179648,
+      "sha256": "74686a03639bbaa066bb9224c2b55e128a18b4218fbaa437cfe1f857130f62dd"
+    },
+    {
+      "path": "04.bin",
+      "bytes": 1179648,
+      "sha256": "e8e452b7013a118e20773ad85195acd0178991cc8d4158a74013b3de0ade045c"
+    },
+    {
+      "path": "05.bin",
+      "bytes": 1179648,
+      "sha256": "3562f9737c5088ad6d353acbf16b4a8574da10d5b9f758bda5afc929b44d99b2"
+    },
+    {
+      "path": "06.bin",
+      "bytes": 1179648,
+      "sha256": "da113dae50e1182d20055904dec3f8386ed774ee894ca79352dfb996811417ee"
+    },
+    {
+      "path": "07.bin",
+      "bytes": 1179648,
+      "sha256": "dbe7c83588adf796b71e557eee2aa8cd13a3a5d6713d537742c6a94cf7911a45"
+    },
+    {
+      "path": "08.bin",
+      "bytes": 1179648,
+      "sha256": "b79da230b80b1b2dc90f33b1046244c11b81cd779f736e0548c06ed69b5738e1"
+    },
+    {
+      "path": "09.bin",
+      "bytes": 1179648,
+      "sha256": "876609bae149d041f49c258c44a40be8d21e297fc146b75b3df82d4d9e9f4ba7"
+    },
+    {
+      "path": "10.bin",
+      "bytes": 1179648,
+      "sha256": "71ce1cfe3e400c7b7372680d7b11acf89509370ab893a6c2b7101c33b7c8e8ab"
+    },
+    {
+      "path": "11.bin",
+      "bytes": 801111,
+      "sha256": "1839fa9e7b03c85c14c5f8368e55e19311908b071d1898d28d2ef2b4d21e3401"
+    }
+  ]
+}
