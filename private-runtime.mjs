@@ -1,8 +1,11 @@
+import {preparePhoneDocument} from './phone-prepare.mjs';
 const status=document.querySelector('#status'),session=document.querySelector('#session');
-let active=null,url=null;
+let active=null,url=null,privatePrepared=null;
 function close(){
  if(active){try{active.contentDocument?.querySelectorAll('video,audio').forEach(media=>{media.pause();media.srcObject?.getTracks().forEach(track=>track.stop());});}catch{}active.remove();active=null;}
- if(url){URL.revokeObjectURL(url);url=null;}session.hidden=true;document.querySelector('#instructions').hidden=false;
+ if(url){URL.revokeObjectURL(url);url=null;}
+ if(privatePrepared){privatePrepared.release();privatePrepared=null;}
+ session.hidden=true;document.querySelector('#instructions').hidden=false;
 }
 document.querySelector('#closeLocal').addEventListener('click',()=>{close();status.textContent='已关闭，摄像头和音乐已停止。重新打开完整专属链接可再次进入。';});
 window.addEventListener('pagehide',close);
@@ -31,11 +34,15 @@ async function openPrivate(){
  let packed;
  try{packed=await crypto.subtle.decrypt({name:'AES-GCM',iv,tagLength:128},key,cipher);}catch{throw Error('链接无效或内容已更新，请使用最新的完整专属链接。');}
  cipher=null;
- const decoded=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).blob();packed=null;
+ let decoded=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).blob();packed=null;
  if(decoded.size!==manifest.plainBytes)throw Error('解压校验失败。');
- const documentBlob=new Blob([decoded],{type:'text/html'});
+ const privateIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||new URLSearchParams(location.search).get('mobileTest')==='1';
+ privatePrepared=await preparePhoneDocument(decoded,(i,n)=>{status.textContent='正在准备照片 '+i+' / '+n+'…';},privateIOS);decoded=null;
+ session.dataset.phoneProfile=JSON.stringify(privatePrepared.stats);
+ const documentBlob=privatePrepared.blob;
  url=URL.createObjectURL(documentBlob);active=document.createElement('iframe');active.title='我的粉色圣诞树';
  active.setAttribute('sandbox','allow-scripts allow-same-origin allow-downloads');active.setAttribute('allow','camera; autoplay; fullscreen');active.allowFullscreen=true;
  active.src=url;session.appendChild(active);session.hidden=false;document.querySelector('#instructions').hidden=true;
 }
 openPrivate().catch(error=>{status.textContent=error.message||'打开失败，请稍后重试。';});
+
