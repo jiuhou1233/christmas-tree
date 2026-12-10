@@ -26,6 +26,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: christmas-pages-ios
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: christmas-pages-ios
 
